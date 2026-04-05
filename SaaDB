@@ -1,0 +1,4 @@
+#!/bin/bash
+DIR="$( cd "$( dirname "${BASH_SOURCE[0]}" )" && pwd )"
+# rm "$DIR/app.py/database.bin" 2>/dev/null 
+cd "$DIR/app.py" && python3 main.py

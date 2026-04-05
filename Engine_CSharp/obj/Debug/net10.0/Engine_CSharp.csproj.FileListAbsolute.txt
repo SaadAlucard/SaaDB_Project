@@ -1,0 +1,14 @@
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/bin/Debug/net10.0/Engine_CSharp
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/bin/Debug/net10.0/Engine_CSharp.deps.json
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/bin/Debug/net10.0/Engine_CSharp.runtimeconfig.json
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/bin/Debug/net10.0/Engine_CSharp.dll
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/bin/Debug/net10.0/Engine_CSharp.pdb
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/obj/Debug/net10.0/Engine_CSharp.GeneratedMSBuildEditorConfig.editorconfig
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/obj/Debug/net10.0/Engine_CSharp.AssemblyInfoInputs.cache
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/obj/Debug/net10.0/Engine_CSharp.AssemblyInfo.cs
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/obj/Debug/net10.0/Engine_CSharp.csproj.CoreCompileInputs.cache
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/obj/Debug/net10.0/Engine_CSharp.dll
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/obj/Debug/net10.0/refint/Engine_CSharp.dll
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/obj/Debug/net10.0/Engine_CSharp.pdb
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/obj/Debug/net10.0/Engine_CSharp.genruntimeconfig.cache
+/Users/ghorfisaad/Documents/prog_emsi/SaaDB_Project/Engine_CSharp/obj/Debug/net10.0/ref/Engine_CSharp.dll
